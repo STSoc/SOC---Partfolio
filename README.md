@@ -1,4 +1,4 @@
-# SOC---Partfolio
+# SOC-Partfolio
 My Cybersecurity and SOC Analyst Portfolio
 <h3 align="center">SOC ANALYST | SECURITY OPERATIONS | DIGITAL FORENSICS | Malware Analysis | Threat Hunting </h3>
 
